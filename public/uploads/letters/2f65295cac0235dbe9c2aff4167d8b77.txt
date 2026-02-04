@@ -1,0 +1,13 @@
+Provider: Medical Practice Group (NPI 1234567890)
+Payer: Aetna
+Patient: User, Test (DOB 1985-06-15)
+Claim #: TEST001  DOS: 2024-01-15
+
+Subject: Appeal for Claim TEST001
+
+We request review of the denial CO-50. Attached are LMN, progress notes, guidelines addressing the payer's rationale.
+
+Please reprocess this claim and issue payment per contract.
+
+Sincerely,
+Dr. Jane Smith, MD

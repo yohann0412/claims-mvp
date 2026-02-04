@@ -1,0 +1,25 @@
+{
+  "claim": {
+    "claimNumber": "CLM001234",
+    "dos": "2024-01-15",
+    "billedCents": 25000,
+    "allowedCents": 20000,
+    "paidCents": 0,
+    "status": "denied",
+    "carcCodes": ["CO-50"],
+    "rarcCodes": ["N386"],
+    "cptCodes": ["99213"],
+    "icd10Codes": ["Z00.00"]
+  },
+  "patient": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "dob": "1985-06-15",
+    "memberId": "MEM123456789"
+  },
+  "payer": {
+    "id": "aetna",
+    "name": "Aetna"
+  },
+  "eraRaw": "Sample ERA raw data for claim CLM001234 - Medical necessity denial for routine examination"
+}
